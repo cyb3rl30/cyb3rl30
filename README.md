@@ -36,7 +36,7 @@ print(f"Sou o {sobre_mim['estudante']} apaixonado por {sobre_mim['paixao']}.")
 
 > ### 💻 Programming Languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,go,bash,js,cpp,c" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=python,bash,js,cpp,c" alt="Programming Languages" />
 </p>
 
 > ### 💀 Pentest & Security Tools
